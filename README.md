@@ -1,6 +1,9 @@
 # tesseract-tabs
 a file manager for your browser tabs. the cure for tab ocd.
 
+![old wip ui](src/assets/@insp/tab-manager-ui.png)
+*this is the old wip ui; updated ui concept/plan coming soon*
+
 ## why?
 1) my tab management is hell and ive needed a fix for a while. 
     i came up with the idea for this extension around spring 2026 and have returned to it dec 2026 because i'm tired of my [tesseract](https://github.com/nitroxhq/tesseract)-less workflow of exporting tabs i wanna close to text and storing it in obsidian or a cloud-syncable, saas app like google docs or capacities or something.
