@@ -1,8 +1,17 @@
-# tesseract-tabs
-a file manager for your browser tabs. the cure for tab ocd.
+<p align="center">
+  <img src="src/assets/logos/tesseract-tabs-padded.png" alt="tesseract tab manager logo" width="120" height="120" />
+</p> 
 
-![old wip ui](src/assets/@insp/tab-manager-ui.png)
+# tesseract tab manager
+a file manager for your browser tabs. the cure for tab ocd.
+> maybe tesstab for short
+
+<p align="center">
+  <img src="src/assets/@insp/tab-manager-ui.png" alt="tesstab old ui" />
+</p>
+
 *this is the old wip ui; updated ui concept/plan coming soon*
+
 
 ## why?
 1) my tab management is hell and ive needed a fix for a while. 
