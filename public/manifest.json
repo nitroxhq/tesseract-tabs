@@ -13,9 +13,7 @@
     "search"
   ],
 
-  "chrome_url_overrides": {
-    "newtab": "index.html"
-  },
+
   "browser_specific_settings": {
     "gecko": {
       "id": "@tesseract-tab-manager.nitroxhq",
